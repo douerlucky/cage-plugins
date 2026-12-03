@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小克</title>
+  <link rel="stylesheet" href="./pet.css">
+  <script defer src="./quotes.js"></script>
+  <script defer src="./portrait.js"></script>
+  <script defer src="./dragon-audio.js"></script>
+  <script defer src="./pet.js"></script>
+</head>
+<body>
+  <main class="pet" aria-label="小克挂件">
+    <div id="bubble" class="bubble" hidden>
+      <div id="speech"></div>
+      <div id="quota-card" hidden>
+        <div id="large-meter" aria-hidden="true"></div>
+        <dl id="quotas"></dl>
+      </div>
+      <small id="quota-stamp" hidden></small>
+      <small id="page-hint" aria-hidden="true"></small>
+      <button id="bubble-action" type="button" aria-label="下一页"></button>
+    </div>
+    <button class="character" id="character" type="button" aria-label="小克，查看额度。双击或按空格与小克互动" title="单击看额度，双击逗小克；键盘 Enter 看额度，空格互动">
+      <span class="portrait-stack">
+        <img id="portrait" src="./art/idle.png" alt="" draggable="false">
+        <canvas id="animation" width="512" height="420" aria-hidden="true" hidden></canvas>
+      </span>
+    </button>
+    <button id="mini-meter" type="button" aria-label="查看当前桌面账号额度" hidden></button>
+    <div class="controls">
+      <span class="connection" id="connection">正在连接</span>
+      <button class="sound" type="button" id="sound" aria-label="声音" aria-pressed="true" title="声音已开启，点击静音">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><g class="waves"><path d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></g><g class="silence"><path d="m16 9 5 6m0-6-5 6"/></g></svg>
+      </button>
+    </div>
+    <div id="announce" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  </main>
+</body>
+</html>

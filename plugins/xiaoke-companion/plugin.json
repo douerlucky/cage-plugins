@@ -1,0 +1,39 @@
+{
+  "name": "xiaoke-companion",
+  "displayName": "Xiaoke Desktop Companion",
+  "version": "0.1.0",
+  "description": "Shows remaining account quota, reply notifications and local turn usage in the default desktop window.",
+  "engines": {
+    "cage": ">=0.2.4"
+  },
+  "kind": "guest",
+  "permissions": [
+    "files",
+    "commands",
+    "screen",
+    "network"
+  ],
+  "categories": [
+    "desktop",
+    "productivity"
+  ],
+  "contributes": {
+    "mcpServers": [
+      {
+        "id": "activity",
+        "command": [
+          "python3",
+          "server.py"
+        ]
+      }
+    ],
+    "views": [
+      {
+        "id": "settings",
+        "title": "Xiaoke",
+        "entry": "view/settings.html",
+        "server": "activity"
+      }
+    ]
+  }
+}

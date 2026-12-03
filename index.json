@@ -2735,6 +2735,120 @@
       "bytes": 101136
     },
     {
+      "name": "xiaoke-companion",
+      "version": "0.1.0",
+      "description": "Shows remaining account quota, reply notifications and local turn usage in the default desktop window.",
+      "permissions": [
+        "files",
+        "commands",
+        "screen",
+        "network"
+      ],
+      "author": {
+        "name": "douerlucky"
+      },
+      "i18n": {
+        "zh-CN": {
+          "displayName": "小克桌面挂件",
+          "description": "在默认桌面窗口显示剩余额度、回复提醒和本地回合用量。"
+        },
+        "zh-TW": {
+          "displayName": "小克桌面掛件",
+          "description": "在預設桌面視窗顯示剩餘額度、回覆提醒和本機每回合用量。"
+        },
+        "ru": {
+          "displayName": "Настольный помощник Сяокэ",
+          "description": "Показывает остаток квоты, уведомления об ответах и расход за каждый запрос в основном окне рабочего стола."
+        },
+        "ar": {
+          "displayName": "رفيق سطح المكتب شياو كه",
+          "description": "يعرض الحصة المتبقية وإشعارات الردود والاستهلاك المحلي لكل جولة في نافذة سطح المكتب الافتراضية."
+        },
+        "fa": {
+          "displayName": "همراه دسکتاپ شیائوکه",
+          "description": "سهمیهٔ باقی‌مانده، اعلان پاسخ‌ها و میزان مصرف هر نوبت را در پنجرهٔ پیش‌فرض دسکتاپ نشان می‌دهد."
+        },
+        "ko": {
+          "displayName": "샤오커 데스크톱 도우미",
+          "description": "기본 데스크톱 창에 남은 사용 한도, 답변 알림, 대화 차례별 로컬 사용량을 표시합니다."
+        },
+        "es": {
+          "displayName": "Xiaoke para el escritorio",
+          "description": "Muestra la cuota restante, los avisos de respuesta y el consumo local de cada turno en la ventana de escritorio predeterminada."
+        },
+        "my": {
+          "displayName": "Xiaoke ဒက်စ်တော့အဖော်",
+          "description": "မူလဒက်စ်တော့ဝင်းဒိုးတွင် ကျန်ရှိသော အသုံးပြုခွင့်ပမာဏ၊ အဖြေအကြောင်းကြားချက်များနှင့် အလှည့်အလိုက် အသုံးပြုမှုပမာဏကို ပြသသည်။"
+        },
+        "be": {
+          "displayName": "Настольны памочнік Сяокэ",
+          "description": "Паказвае рэшту квоты, апавяшчэнні пра адказы і лакальны расход за кожны запыт у асноўным акне працоўнага стала."
+        },
+        "ps": {
+          "displayName": "د ډیسټاپ ملګری شیاوکه",
+          "description": "د ډیسټاپ په اصلي کړکۍ کې پاتې ونډه، د ځواب خبرتیاوې او د هر پړاو ځايي مصرف ښيي."
+        },
+        "prs": {
+          "displayName": "همراه دسکتاپ شیاوکه",
+          "description": "سهمیۀ باقی‌مانده، خبرهای پاسخ و مصرف محلی هر نوبت را در پنجرۀ پیش‌فرض دسکتاپ نشان می‌دهد."
+        },
+        "am": {
+          "displayName": "የዴስክቶፕ ጓደኛ ሽያኦከ",
+          "description": "በነባሪው የዴስክቶፕ መስኮት የቀረውን የአጠቃቀም ኮታ፣ የምላሽ ማሳወቂያዎችን እና የእያንዳንዱን ዙር ፍጆታ ያሳያል።"
+        },
+        "so": {
+          "displayName": "Xiaoke, wehelka miiska shaqada",
+          "description": "Wuxuu daaqadda caadiga ah ee miiska shaqada ku tusaa qoondada hadhay, ogeysiisyada jawaabaha iyo isticmaalka wareeg kasta ee qalabkan."
+        },
+        "ti": {
+          "displayName": "መሓዛ ዴስክቶፕ ሽያኦከ",
+          "description": "ኣብ ነባሪ መስኮት ዴስክቶፕ ዝተረፈ ኮታ፣ ምልክታታት መልስን ናይ ነፍሲ ወከፍ ዙር ኣጠቓቕማን የርኢ።"
+        },
+        "fr": {
+          "displayName": "Xiaoke, compagnon de bureau",
+          "description": "Affiche le quota restant, les notifications de réponse et la consommation locale de chaque échange dans la fenêtre de bureau par défaut."
+        }
+      },
+      "displayName": "Xiaoke Desktop Companion",
+      "categories": [
+        "desktop",
+        "productivity"
+      ],
+      "kind": "guest",
+      "engines": {
+        "cage": ">=0.2.4"
+      },
+      "contributes": {
+        "mcpServers": [
+          {
+            "id": "activity",
+            "command": [
+              "python3",
+              "server.py"
+            ]
+          }
+        ],
+        "views": [
+          {
+            "id": "settings",
+            "title": "Xiaoke",
+            "entry": "view/settings.html",
+            "server": "activity"
+          }
+        ]
+      },
+      "runtime": "python3",
+      "source": {
+        "project": "ApprenTice-Von/AI-Fanworks (character artwork)",
+        "version": "cc5ace4aea5130d3d3ddcc1ebe087e3c7175aadc",
+        "license": "CC-BY-NC-SA-4.0",
+        "url": "https://github.com/ApprenTice-Von/AI-Fanworks/tree/cc5ace4aea5130d3d3ddcc1ebe087e3c7175aadc/ApprenTice/AI-Girls-and-Chibis"
+      },
+      "archive": "https://raw.githubusercontent.com/Lee-xeo/cage-plugins/main/dist/xiaoke-companion-0.1.0.tar.gz",
+      "sha256": "130fcba8606a791d4f25d00bfae7521968b91440f95ba0b7c4909d88a3f961c8",
+      "bytes": 2386395
+    },
+    {
       "name": "desktop-control",
       "version": "0.3.2",
       "description": "Sees the screen and uses the mouse and keyboard of this computer.",

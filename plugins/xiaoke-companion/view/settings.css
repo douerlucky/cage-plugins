@@ -1,0 +1,15 @@
+:root { color-scheme: light dark; font: 15px/1.65 system-ui,sans-serif; }
+body { margin: 0; }
+main { max-width: 34rem; margin: 8vh auto; padding: 0 24px; }
+img { object-fit: contain; display: block; }
+h1 { font-size: 1.65rem; margin: 12px 0 2px; }
+p { margin: 8px 0 18px; }
+button { font: inherit; font-weight: 600; padding: 7px 18px; border: 1px solid #9e5639;
+  border-radius: 8px; background: #99472b; color: white; cursor: pointer; }
+button:disabled { opacity: .6; cursor: default; }
+#status { font-size: .89rem; }
+dl { border-top: 1px solid #8887; display: grid; grid-template-columns: max-content 1fr;
+  padding-top: 16px; gap: 7px 18px; }
+dt { font-weight: 600; }
+dd { margin: 0; }
+code { font-size: .94em; }

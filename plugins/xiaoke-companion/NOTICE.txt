@@ -1,0 +1,46 @@
+原创代码与台词
+
+本项目独立编写的代码及为本挂件创作的对白采用 MIT 许可，全文见 LICENSE。view/quotes.js 收录 49 句普通台词和 1 句彩蛋。人物的好奇、坦诚和幽默参考了 Anthropic 公开的角色介绍，书和橙花来自本页下列同人形象参考。
+https://www.anthropic.com/research/claude-character
+
+关于中文、封号信与黎曼猜想的笑话根据用户提供的梗改写。“You're absolutely right!” 的场景可见 Anthropic 的物理实验记录。钨块与穿西装送货的情节来自其小卖部实验。气泡的包袱为本挂件创作。
+https://linux.do/t/topic/2984742
+https://www.anthropic.com/research/vibe-physics
+https://www.anthropic.com/research/project-vend-1
+
+第三方来源
+
+liangcka 的 xiaoke-quota 为单击翻页、抽句防重与额度互动提供了设计参考。旧版本使用过该项目的语录。原项目的授权全文及版权声明保存在 third-party/xiaoke-quota-LICENSE.txt。
+
+Required Notice: Copyright (c) 2026 liangcka (https://github.com/liangcka/xiaoke-quota)
+
+交互设计参考
+https://github.com/liangcka/xiaoke-quota/blob/f1a82ff5549eadfe7d97ac1d76492178ed70a63c/app/ClaudeNiang.ps1
+
+Token 的四项求和、今日和近七天窗口参考了原版小克的本地统计。Cage 版从 Claude Code 的回合结束事件采集，再从本地用量记录汇总。
+https://github.com/liangcka/xiaoke-quota/blob/f1a82ff5549eadfe7d97ac1d76492178ed70a63c/app/Collector.ps1
+
+角色美术
+
+view/art/ 中的六张表情图由本项目参照 ApprenTice-Von 的 Claude-Chibi 重新生成及加工，按 CC BY-NC-SA 4.0 署名、非商业性使用、相同方式共享。原作、参考来源、改动和协议链接见 view/art/署名.txt。
+
+角色按下与松开的声音
+
+录音为 Slothfully_So 的《Rubber Duck》，于 2023 年 4 月 26 日在 Freesound 发布。作者为该条目标注 CC0 1.0 Universal，本项目按同一条件提供独立裁剪的 press.wav 与 release.wav。两段 WAV 的全部采样均来自作者条目提供的高品质试听。回复完成和失败的提示音由本项目合成。
+
+作者与条目  https://freesound.org/people/Slothfully_So/sounds/685067/
+官方高品质试听  https://cdn.freesound.org/previews/685/685067_14917920-hq.mp3
+试听文件 SHA-256  b77a25c84a3847f9e068abff2ecb79b1720afcb136775ba19cbfe5da28098dda
+CC0 1.0 全文  third-party/CC0-1.0.txt
+https://creativecommons.org/publicdomain/zero/1.0/
+
+从试听解码出的 44,100 Hz 立体声中裁取以下范围。帧号从零起计，含起点、不含终点。保留原速与双声道，两段统一使用 0.37 的线性增益，边缘采用 66 帧淡入和 154 帧淡出，导出为 16 位 PCM WAV。
+
+press.wav    帧 13191–23688（299.116–537.143 ms），时长 238.027 ms
+SHA-256  35dc6324ffda30a64d09afdacd5a1530237cf7262b0bf50de23e49cb5859078e
+release.wav  帧 25321–30091（574.172–682.336 ms），时长 108.163 ms
+SHA-256  e45e7e37cfcb45e7009b2121475fc068f692dc48defe543e4ce5a52d775abc39
+
+按下、松开的分段触发和短按时提前 40 ms 衔接的规则参考 InhamiRei 的 Codex-DragonGirl。该项目自己的 Ya1／Ya2 来自 MeteorNOX 的 DeepSeek-Balance-Whale-Widget，其 MP3 原件不随本包分发。上述 CC0 来源及指纹对应本项目直接从 Freesound 取得并裁剪的音频。
+https://github.com/InhamiRei/Codex-DragonGirl/blob/4b8ef067ad72720257ea73736754c34df4dec4ad/src/shared/audio-library.js#L110-L123
+https://github.com/InhamiRei/Codex-DragonGirl/blob/4b8ef067ad72720257ea73736754c34df4dec4ad/assets/audio/original-audio-sources.json#L1-L27

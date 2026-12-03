@@ -1,0 +1,13 @@
+小克 Chibi 挂件表情
+
+角色改编参考：ApprenTice（ApprenTice-Von）的 Claude-Chibi。
+原作参考：ZipZipPipe，《大 AI 与小 AI 们》。
+形象来源：https://github.com/ApprenTice-Von/AI-Fanworks/blob/cc5ace4aea5130d3d3ddcc1ebe087e3c7175aadc/ApprenTice/AI-Girls-and-Chibis/Claude-Chibi.png
+参考提示词：https://github.com/ApprenTice-Von/AI-Fanworks/blob/cc5ace4aea5130d3d3ddcc1ebe087e3c7175aadc/ApprenTice/AI-Girls-and-Chibis/Prompts.md#claude-chibi
+源目录授权：https://github.com/ApprenTice-Von/AI-Fanworks/blob/cc5ace4aea5130d3d3ddcc1ebe087e3c7175aadc/ApprenTice/AI-Girls-and-Chibis/README.md#授权说明
+原作链接：https://www.bilibili.com/video/BV1tE9XBbErS/
+
+本次改动：参照 GPT 娘桌宠的侧脸构图与眼部表情，使用 ImageGen 生成新的铜橙发、肩胸裁切的透明小克，制作眨眼、星星眼、害羞、泪眼与圈圈眼差分。音源、语录与交互规则的出处见插件根目录的 NOTICE.txt。
+eyelids.png 是从 idle.png 和 blink.png 派生的十二帧眼睑动画。分别沿上睫毛与虹膜下缘变形，用闭眼图的肤色填充逐渐遮住的眼睛。
+以上小克派生美术沿用署名—非商业性使用—相同方式共享 4.0 国际许可（CC BY-NC-SA 4.0）。
+https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -1,0 +1,7 @@
+{
+  "name": "cage-xiaoke-bridge",
+  "version": "0.3.2",
+  "description": "在本地 Code 会话显示小克配对标记，记录主回复结果、回合 Token、额度窗口变化和会话账本增量。",
+  "author": { "name": "Cage 小克" },
+  "types": "./types/index.d.ts"
+}
